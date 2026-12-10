@@ -28,3 +28,4 @@ build/
 
 # Test output
 *.xlsx
+.aider*
